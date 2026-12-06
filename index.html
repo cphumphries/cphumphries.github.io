@@ -51,16 +51,18 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--green);outline-offs
 .bar nav{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:16px}
 .bar nav a{color:var(--body)}
 .bar nav a:hover{color:var(--green);text-decoration:none}
-@media (max-width:560px){.bar .wrap{gap:2px 0}.bar .site{flex-basis:100%}.bar nav{flex-wrap:nowrap;gap:0 15px;font-size:15px;white-space:nowrap;overflow-x:auto;scrollbar-width:none}.bar nav a:first-child{display:none}}
+.bar nav .s{display:none}
+@media (max-width:560px){.bar .wrap{gap:2px 0}.bar .site{flex-basis:100%}.bar nav{flex-wrap:nowrap;gap:0 15px;font-size:15px;white-space:nowrap;overflow-x:auto;scrollbar-width:none}.bar nav a:first-child{display:none}.bar nav .l{display:none}.bar nav .s{display:inline}}
 </style>
 <header class="bar">
   <div class="wrap">
     <a class="site" href="#about">Dr Chris Humphries</a>
     <nav aria-label="Sections">
       <a href="#about">About</a>
-      <a href="#work">Track record</a>
+      <a href="#work"><span class="l">Track record</span><span class="s">Record</span></a>
       <a href="#roles">Roles</a>
-      <a href="#publications">Publications</a>
+      <a href="#people"><span class="l">Developing people</span><span class="s">People</span></a>
+      <a href="#publications"><span class="l">Publications</span><span class="s">Papers</span></a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -158,22 +160,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--green);outline-offs
 .lede{max-width:37em;margin-bottom:28px}
 @media (min-width:680px){.rel{columns:2;column-gap:48px}}
 </style>
-<section class="sec" id="people">
-  <div class="wrap cols">
-    <h2>Developing people</h2>
-    <div>
-      <p class="lede">Developing people is a core part of my job, in the emergency department and in research.</p>
-      <dl class="rel">
-        <div><dt>Research supervision</dt><dd>Two MSc and one BSc research projects supervised in the last 12 months.</dd></div>
-        <div><dt>Senior authorship</dt><dd>Mentoring and coaching early-career researchers from first analysis to publication, most recently as senior author in <a href="https://doi.org/10.1136/bmjment-2026-303019">BMJ Mental Health</a>.</dd></div>
-        <div><dt>Clinical training</dt><dd>Building the skills of resident doctors in emergency medicine.</dd></div>
-        <div><dt>Leading teams</dt><dd>Chair of a Royal College of Emergency Medicine National Quality Improvement Project, lead author or chair of national guideline groups, and principal investigator on funded research.</dd></div>
-      </dl>
-    </div>
-  </div>
-</section>
-
-<section class="sec alt" id="roles">
+<section class="sec" id="roles">
   <div class="wrap cols">
     <h2>Roles and affiliations</h2>
     <dl class="rel">
@@ -185,6 +172,21 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--green);outline-offs
       <div><dt>Industry</dt><dd>Medical device, diagnostics and contract research companies, under NDA.</dd></div>
       <div><dt>International</dt><dd>Emergency care collaborators across the UK, USA and Australia.</dd></div>
     </dl>
+  </div>
+</section>
+
+<section class="sec alt" id="people">
+  <div class="wrap cols">
+    <h2>Developing people</h2>
+    <div>
+      <p class="lede">Developing people is a core part of my job, in the emergency department and in research.</p>
+      <dl class="rel">
+        <div><dt>Research supervision</dt><dd>Two MSc and one BSc research projects supervised in the last 12 months.</dd></div>
+        <div><dt>Senior authorship</dt><dd>Mentoring and coaching early-career researchers from first analysis to publication, most recently as senior author in <a href="https://doi.org/10.1136/bmjment-2026-303019">BMJ Mental Health</a>.</dd></div>
+        <div><dt>Clinical training</dt><dd>Building the skills of resident doctors in emergency medicine.</dd></div>
+        <div><dt>Leading teams</dt><dd>Chair of a Royal College of Emergency Medicine National Quality Improvement Project, lead author or chair of national guideline groups, and principal investigator on funded research.</dd></div>
+      </dl>
+    </div>
   </div>
 </section>
 
