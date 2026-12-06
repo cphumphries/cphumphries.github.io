@@ -1,0 +1,56 @@
+# Chris Humphries
+
+> Dr Chris Humphries is an emergency physician and clinician-scientist at the University of Edinburgh, UK. He works across AI and machine learning for health, health informatics and clinical trials. He is open to industry collaborations, fractional roles, advisory and consulting work and visiting fellowships.
+
+Website: https://chrishumphries.uk/
+
+## Summary
+
+- Emergency physician with fourteen years of clinical practice, based in Edinburgh, UK.
+- Has delivered phase 1 and phase 2 clinical trials.
+- Builds validated machine learning models for prediction and causal inference from real patient data.
+- Has used generative AI within secure NHS infrastructure to drive the redesign of clinical pathways.
+- His research has a track record of entering national guidance.
+- Qualifications: MBChB, FRCEM, PGDip (Medical Toxicology), DLM, DRCOG. PhD, University of Edinburgh (award expected January 2027).
+
+## Track record
+
+- AI-driven medical informatics: generative AI brought into secure NHS infrastructure so that clinical notes can be read at scale without leaving the health service. Checked against clinician review, the approach found twice as many alcohol, drug and self-harm presentations as coded data.
+- Predictive and causal modelling: machine learning and Bayesian models that go beyond standard regression. A risk score from routine admission blood tests identifies patients who develop liver injury despite treatment (AUC 0.93 against 0.82 for the current benchmark). A multi-biomarker machine learning model predicts whether an injury is worsening (AUC 0.85 against 0.63 for the standard test). A Bayesian counterfactual framework lets each patient act as their own control in an uncontrolled early-phase trial.
+- Clinical trials: ran the delivery of MAIL, a first-in-human phase 1 trial of macrophage cell therapy for acute liver injury, and was an investigator on HiSNAP, a multicentre randomised phase 2 trial of higher-dose acetylcysteine after paracetamol overdose. Works with EMERGE, the emergency medicine research group at the Royal Infirmary of Edinburgh.
+- Preclinical and device: preclinical models of drug-induced organ injury, and commercial collaborations with medical device, diagnostics and contract research companies.
+- National guidance and policy: lead author or chair of multiple Royal College of Emergency Medicine best practice guidelines and of the UK consensus on acute behavioural disturbance.
+
+## Roles and affiliations
+
+- University of Edinburgh: Medical Research Council Clinical Research Fellow, then Postdoctoral Clinical Lecturer in Generative AI, Medical Informatics and Data Science from February 2027.
+- Fellow of the Generative AI Laboratory, University of Edinburgh.
+- Royal College of Emergency Medicine: advisor on AI, data science and health informatics; member of the Toxicology Advisory Group; chair of a National Quality Improvement Project.
+- Emergency Medicine Journal: Associate Editor and member of the Senior Editorial Team.
+
+## Developing people
+
+- Supervised two MSc and one BSc research projects in the last 12 months.
+- Mentors early-career researchers to publication as senior author.
+- Trains resident doctors in emergency medicine.
+
+## Selected publications
+
+- [Counterfactual biomarker modeling for efficacy inference and dose finding in uncontrolled early-phase trials of acute organ injury](https://doi.org/10.1002/cpt.70580): Clinical Pharmacology and Therapeutics, 2026
+- [Prediction of acetaminophen-induced hepatotoxicity in acetylcysteine-treated patients using routine admission biomarkers](https://pubmed.ncbi.nlm.nih.gov/43076808/): Annals of Emergency Medicine, 2026
+- [Prediction of acute liver injury trajectory in patients following acetaminophen overdose: a multibiomarker machine learning proof-of-concept study](https://doi.org/10.1002/cpt.70320): Clinical Pharmacology and Therapeutics, 2026
+- [Routinely collected health data carry recoverable predictive signal for mental health admission or death after paracetamol overdose](https://doi.org/10.1136/bmjment-2026-303019): BMJ Mental Health, 2026
+- [Half of alcohol, drug, and self-harm presentations cannot be identified in coded emergency department data: a diagnostic accuracy study of a large language model](https://doi.org/10.64898/2026.08.26.26361443): medRxiv preprint, 2026
+- [Engaging clinical organisations in language model method development](https://neurips.cc/virtual/2026/162810): NeurIPS RCMLR workshop, 2026
+- [A primer on evaluation methods for large language models in healthcare](https://arxiv.org/abs/2609.14819): arXiv preprint, 2026
+- [Macrophage Therapy for Acute Liver Injury (MAIL): protocol for a phase 1 randomised, open-label, dose-escalation study](https://doi.org/10.1136/bmjopen-2024-089417): BMJ Open, 2024
+- [Consensus on acute behavioural disturbance in the UK: a multidisciplinary modified Delphi study](https://doi.org/10.1136/emermed-2023-213335): Emergency Medicine Journal, 2024
+
+## Profiles and contact
+
+- [Contact details](https://chrishumphries.uk/#contact)
+- [ORCID](https://orcid.org/0000-0002-6231-2603)
+- [Google Scholar](https://scholar.google.com/citations?user=-58sIowAAAAJ)
+- [LinkedIn](https://www.linkedin.com/in/cphumphries/)
+- [University of Edinburgh profile](https://www.research.ed.ac.uk/en/persons/chris-humphries/)
+- [GitHub](https://github.com/cphumphries)
