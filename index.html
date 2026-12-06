@@ -76,9 +76,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--green);outline-offs
 .who h1{font:400 30px/1.2 var(--head);color:var(--ink)}
 .who .letters{font:400 15.5px/1.4 var(--head);color:var(--muted);margin-top:8px}
 .who .role{font:400 17px/1.35 var(--head);color:var(--body);margin-top:14px;text-wrap:balance}
+.who .field{font:400 15.5px/1.35 var(--head);color:var(--muted);margin-top:6px}
 .who .aff{margin-top:16px;display:grid;gap:4px;font:400 17px/1.35 var(--head)}
 .who .links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-top:18px;font-size:16px}
-@media (max-width:719px){.who{text-align:left;display:grid;grid-template-columns:104px 1fr;column-gap:18px;align-items:center}.who img{width:104px;height:104px;margin:0;grid-row:1 / span 3}.who h1{font-size:25px;align-self:end}.who .letters{margin-top:2px;font-size:14px}.who .role{margin-top:4px;font-size:16px;align-self:start}.who .aff{grid-column:1 / -1;margin-top:18px;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:16px}.who .links{grid-column:1 / -1;justify-content:flex-start;margin-top:10px}}
+@media (max-width:719px){.who{text-align:left;display:grid;grid-template-columns:104px 1fr;column-gap:18px;align-items:center}.who img{width:104px;height:104px;margin:0;grid-row:1 / span 4}.who h1{font-size:25px;align-self:end}.who .letters{margin-top:2px;font-size:14px}.who .role{margin-top:4px;font-size:16px;align-self:start}.who .field{grid-column:2;margin-top:2px;font-size:14px}.who .aff{grid-column:1 / -1;margin-top:18px;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:16px}.who .links{grid-column:1 / -1;justify-content:flex-start;margin-top:10px}}
 @media (min-width:720px) and (max-width:979px){.who img{width:170px;height:170px}.who h1{font-size:25px}.who .letters{font-size:13px}.who .aff{font-size:15.5px}.who .links{font-size:15px;gap:6px 11px}}
 .bio h2{font-size:38px}
 .bio p{margin-top:16px;max-width:35em;font-size:19px}
@@ -92,6 +93,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--green);outline-offs
       <h1>Chris Humphries</h1>
       <p class="letters">MBChB FRCEM PGDip DLM DRCOG</p>
       <p class="role">Emergency physician and clinician-scientist</p>
+      <p class="field">Emergency medicine and clinical toxicology</p>
       <p class="aff">
         <a href="https://www.research.ed.ac.uk/en/persons/chris-humphries/">University of Edinburgh</a>
         <a href="https://gail.ed.ac.uk/">Generative AI Laboratory</a>
@@ -127,7 +129,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--green);outline-offs
     <div class="items">
       <div class="item">
         <h3>AI-driven medical informatics</h3>
-        <p>Generative AI brought into secure NHS infrastructure, so that clinical notes can be read at scale without leaving the health service. Checked against clinician review, the approach found twice as many alcohol, drug and self-harm presentations as coded data. That evidence is now leading to redesigned clinical pathways.</p>
+        <p>Generative AI, including large language models, brought into secure NHS infrastructure, so that the free-text clinical notes in electronic health records can be read at scale without leaving the health service. Checked against clinician review, the approach found twice as many alcohol, drug and self-harm presentations as coded data. That evidence is now leading to redesigned clinical pathways.</p>
         <div class="btns"><a href="https://doi.org/10.64898/2026.08.26.26361443">Diagnostic accuracy study</a><a href="https://neurips.cc/virtual/2026/162810">NeurIPS workshop paper</a><a href="https://arxiv.org/abs/2609.14819">Evaluation primer</a></div>
       </div>
       <div class="item">
